@@ -1,0 +1,6 @@
+{
+  "name": "Blitz Squad",
+  "description": "Fast-paced 3D arena hero shooter with instant squad switching, dual FPS/TPS camera modes, unique hero abilities, and objective base siege combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
